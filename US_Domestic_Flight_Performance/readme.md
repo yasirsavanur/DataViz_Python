@@ -44,7 +44,7 @@ Each row represents a single flight and includes (among many others):
 
 In this repo I work with a **sample of 27,000 flights** saved as:
 
-- [`airline_data.csv`](airline_data.csv)
+- [`airline_data.csv`](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/data/airline_data.csv)
 
 This is enough for exploration and visualisation without killing your laptop.
 
@@ -54,16 +54,16 @@ This is enough for exploration and visualisation without killing your laptop.
 
 Key files and folders (clickable):
 
-- [`airline_data.csv`](airline_data.csv)  
+- [`airline_data.csv`](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/data/airline_data.csv)  
   Sample of the airline on-time performance dataset.
 
-- [`US Flights - Plotly.ipynb`](US%20Flights%20-%20Plotly.ipynb)  
+- [`US Flights - Plotly.ipynb`](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/notebooks/US%20Flights%20-%20Plotly.ipynb)  
   Jupyter notebook where I experiment with Plotly charts (bar, pie, histogram, line, sunburst, etc.).
 
-- [`US Flights - dash_basics.py`](US%20Flights%20-%20dash_basics.py)  
+- [`US Flights - dash_basics.py`](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/notebooks/US%20Flights%20-%20dash_basics.py)  
   Basic Dash app to display static charts laid out in a simple dashboard.
 
-- [`US Flights - dash_interactivity.py`](US%20Flights%20-%20dash_interactivity.py)  
+- [`US Flights - dash_interactivity.py`](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/US%20Flights%20-%20dash_interactivity.py)  
   Dash app with user input (year selection) to update charts interactively.
 
 - [`9) flight_delay.py`](9%29%20flight_delay.py)  
