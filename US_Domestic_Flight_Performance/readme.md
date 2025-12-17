@@ -69,18 +69,18 @@ Key files and folders (clickable):
 - [`9) flight_delay.py`](9%29%20flight_delay.py)  
   Dash app focused on **delay components** (carrier, weather, NAS, security, late aircraft) by month and airline.
 
-- [`Yearly Flight Performance-Delay Report/Yearly Performance:Delay Report.py`](Yearly%20Flight%20Performance-Delay%20Report/Yearly%20Performance%3ADelay%20Report.py)  
+- [`Yearly Flight Performance-Delay Report/Yearly Performance:Delay Report.py`](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/Yearly%20Performance%3ADelay%20Report.py)  
   Main Dash application combining:
   - A **Yearly Flight Performance** view.
   - A **Yearly Flight Delay** view.
 
-- `Yearly Flight Performance-Delay Report/Flight Performance Report Dashboard Screenshots/`  
+- [`Yearly Flight Performance-Delay Report/Flight Performance Report Dashboard Screenshots/`] (https://github.com/yasirsavanur/DataViz_Python/tree/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/performance_reports_images)  
   Saved screenshots of the yearly performance dashboards (bar, line, pie, choropleth, block charts).
 
-- `Yearly Flight Performance-Delay Report/Flight Delay Report Dashboard Screenshots/`  
+- [`Yearly Flight Performance-Delay Report/Flight Delay Report Dashboard Screenshots/`](https://github.com/yasirsavanur/DataViz_Python/tree/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/delay_report_images)  
   Saved screenshots of the yearly delay dashboards (line charts by delay type, 2015–2020).
 
-- `8 - plot(x).png`, `9 - plot(x).png`, `dash - plot.png`  
+- [`8 - plot(x).png`], [`9 - plot(x).png`], [`dash - plot.png`](https://github.com/yasirsavanur/DataViz_Python/tree/main/US_Domestic_Flight_Performance/images) 
   Extra static plots from intermediate exercises and experiments.
 
 ---
@@ -134,7 +134,7 @@ This gives a quick snapshot of which carriers dominate traffic in the sample.
 
 Line charts help show how busy each year is and how flights fluctuate across months.
 
-![Line graph – monthly flight counts (2019)](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Performance%20Report%20Dashboard%20Screenshots/Line%20Graph%20-%202019.png)
+![Line graph – monthly flight counts (2019)](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/performance_reports_images/Bar%20Chart%20-%202019.png)
 
 You can see seasonal patterns (busier periods vs quieter months) and compare that with other years like 2015 or 2020.
 
@@ -142,7 +142,7 @@ You can see seasonal patterns (busier periods vs quieter months) and compare tha
 
 Choropleth maps show how flights are spread across US states.
 
-![Choropleth – flights by destination state (2019)](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Performance%20Report%20Dashboard%20Screenshots/Choropleth%20Map%20-%202019.png)
+![Choropleth – flights by destination state (2019)](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/performance_reports_images/Choropleth%20Map%20-%202019.png)
 
 This makes it easy to spot which regions receive more traffic and which are relatively quiet.
 
@@ -150,9 +150,9 @@ This makes it easy to spot which regions receive more traffic and which are rela
 
 Pie and block charts show the share of flights by airline or other categories.
 
-![Pie chart – share of flights by airline (2019)](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Performance%20Report%20Dashboard%20Screenshots/Pie%20Chart%20-%202019.png)
+![Pie chart – share of flights by airline (2019)](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/performance_reports_images/Pie%20Chart%20-%202019.png)
 
-![Block chart – flight distribution (2019)](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Performance%20Report%20Dashboard%20Screenshots/Block%20Chart%20-%202019.png)
+![Block chart – flight distribution (2019)](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/performance_reports_images/Block%20Chart%20-%202019.png)
 
 These give a more “at a glance” view of how the sample is split across carriers.
 
@@ -165,15 +165,15 @@ The Dash app computes average monthly delays by airline and delay category for a
 
 For each year from 2015 to 2020 you’ll find line charts like:
 
-![Carrier delay – 2019](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Delay%20Report%20Dashboard%20Screenshots/%28Line%29%20Carrier%20delay%20-%202019.png)
+![Carrier delay – 2019](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/delay_report_images/(Line)%20Carrier%20delay%20-%202019.png)
 
-![Weather delay – 2019](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Delay%20Report%20Dashboard%20Screenshots/%28Line%29%20Weather%20delay%20-%202019.png)
+![Weather delay – 2019](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/delay_report_images/(Line)%20Weather%20delay%20-%202019.png)
 
-![NAS delay – 2019](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Delay%20Report%20Dashboard%20Screenshots/%28Line%29%20NAS%20delay%20-%202019.png)
+![NAS delay – 2019](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/delay_report_images/(Line)%20NAS%20delay%20-%202019.png)
 
-![Security delay – 2019](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Delay%20Report%20Dashboard%20Screenshots/%28Line%29%20Security%20delay%20-%202019.png)
+![Security delay – 2019](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/delay_report_images/(Line)%20Security%20delay%20-%202019.png)
 
-![Late aircraft delay – 2019](Yearly%20Flight%20Performance-Delay%20Report/Flight%20Delay%20Report%20Dashboard%20Screenshots/%28Line%29%20Late%20Aircraft%20delay%20-%202019.png)
+![Late aircraft delay – 2019](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/yearly_flight_performance%26delay_reports/delay_report_images/(Line)%20Late%20Aircraft%20delay%20-%202019.png)
 
 You can swap the year in the filename (2015–2020) to show other years.
 
@@ -181,7 +181,7 @@ You can swap the year in the filename (2015–2020) to show other years.
 
 ### 3. Plotly Notebook Experiments
 
-The notebook [`US Flights - Plotly.ipynb`](US%20Flights%20-%20Plotly.ipynb) contains smaller one-off charts used to get familiar with Plotly:
+The notebook [`US Flights - Plotly.ipynb`](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/notebooks/US%20Flights%20-%20Plotly.ipynb) contains smaller one-off charts used to get familiar with Plotly:
 
 - Flights by destination state
 - Percentage of flights by reporting airline
@@ -191,12 +191,12 @@ The notebook [`US Flights - Plotly.ipynb`](US%20Flights%20-%20Plotly.ipynb) cont
 
 Example image slots (these point to the PNGs saved during those exercises):
 
-![Dash layout experiment](dash%20-%20plot.png)
+![Dash layout experiment](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/images/dash%20-%20plot.png)
 
-![Exercise 8 – plot 1](8%20-%20plot%281%29.png)  
-![Exercise 8 – plot 2](8%20-%20plot%282%29.png)
+![Exercise 8 – plot 1](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/images/8%20-%20plot(1).png)  
+![Exercise 8 – plot 2](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/images/8%20-%20plot(2).png)
 
-![Exercise 9 – delay dashboard snapshot](9%20-%20plot%281%29.png)
+![Exercise 9 – delay dashboard snapshot](https://github.com/yasirsavanur/DataViz_Python/blob/main/US_Domestic_Flight_Performance/images/9%20-%20plot(1).png)
 
 These are mainly for practice and for showing intermediate steps in the learning process.
 
